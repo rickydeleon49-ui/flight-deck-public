@@ -138,4 +138,4 @@ a new "Last updated" date.
 ## Contact
 
 Questions about this policy: open an issue at
-<https://github.com/rickydeleon49-ui/Flight-training-/issues>.
+<https://github.com/rickydeleon49-ui/flight-deck-public/issues>.
