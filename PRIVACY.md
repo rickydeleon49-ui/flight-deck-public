@@ -1,6 +1,6 @@
 # Your Flight Deck privacy policy
 
-Last updated: 8 November 2026
+Last updated: 12 December 2026
 Provider terms last reviewed: 8 November 2026
 
 Your Flight Deck is a study companion for student pilots. This policy explains
@@ -71,6 +71,19 @@ IP address.
 - When you turn on airport weather and look up an airport, the app sends only
   the four-letter airport code to the US National Weather Service's Aviation
   Weather Center (`aviationweather.gov`).
+
+### iPhone Shortcuts (only when you run one)
+
+- On iPhone, the app keeps a small summary file in its own folder so the
+  Shortcuts actions (Get Cards Due Today, Get Reading Progress, Get Study Week)
+  can work. It holds flashcard fronts, reading titles and pages, the last
+  week's review counts and practice test scores, current goal titles, and open
+  homework titles and due dates. It never holds card backs, notes, journal
+  entries, homework instructions, money records or keys.
+- Nothing in that file leaves your phone until you run a shortcut yourself.
+  The text then goes wherever that shortcut sends it: Claude, another app, or
+  any other shortcut you build. That app's own privacy policy applies.
+- The actions only work after you unlock your phone.
 
 ### FAA handbooks
 
