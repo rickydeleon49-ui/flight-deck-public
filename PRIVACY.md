@@ -1,6 +1,6 @@
 # Your Flight Deck privacy policy
 
-Last updated: 12 December 2026
+Last updated: 13 December 2026
 Provider terms last reviewed: 8 November 2026
 
 Your Flight Deck is a study companion for student pilots. This policy explains
@@ -71,6 +71,17 @@ IP address.
 - When you turn on airport weather and look up an airport, the app sends only
   the four-letter airport code to the US National Weather Service's Aviation
   Weather Center (`aviationweather.gov`).
+
+### Microphone (only when you record a lecture)
+
+- If you record a lecture, the app uses the microphone only while you are
+  recording.
+- The audio is saved on your device and written out into text on your device.
+  It is never uploaded, and it is not included in the app's backups or in
+  iPhone backups. You can delete the audio at any time and keep the words.
+- The written transcript is turned into study notes only when you choose,
+  using the AI provider you set up.
+- Ask before recording people; some places require everyone's consent.
 
 ### iPhone Shortcuts (only when you run one)
 
