@@ -1,6 +1,6 @@
 # Your Flight Deck privacy policy
 
-Last updated: 13 December 2026
+Last updated: 24 December 2026
 Provider terms last reviewed: 8 November 2026
 
 Your Flight Deck is a study companion for student pilots. This policy explains
@@ -58,13 +58,17 @@ IP address.
   tier Google may use what you send to improve its products. How long
   Anthropic keeps your files, and whether they are used for training, is set
   by Anthropic's own terms and privacy policy. These terms can change, so see
-  [Google's Gemini API terms](https://ai.google.dev/gemini-api/terms) and
-  [Anthropic's commercial terms](https://www.anthropic.com/legal/commercial-terms)
-  and [privacy policy](https://www.anthropic.com/legal/privacy). Send study
-  material only. The app asks Google to delete its copy sooner when the file
+  Google's Gemini API terms (<https://ai.google.dev/gemini-api/terms>),
+  Anthropic's commercial terms
+  (<https://www.anthropic.com/legal/commercial-terms>) and Anthropic's privacy
+  policy (<https://www.anthropic.com/legal/privacy>). Send study material only. The app asks Google to delete its copy sooner when the file
   changes or you disconnect. Provider terms last reviewed: 8 November 2026.
-- AI answers are saved on your device only after you choose to save them.
-  Ask conversations are not saved.
+- A photo or scan you add in the app stays on your device unless you choose to
+  send it to your AI provider.
+- A study guide is saved after you choose to save it. Flashcards and practice
+  tests are saved on your device as soon as they are ready. Unfinished work and
+  finished answers that are waiting for you are kept in the app's folder until
+  you save or discard them. Ask conversations are not saved.
 
 ### Airport weather (off until you turn it on)
 
@@ -81,6 +85,9 @@ IP address.
   iPhone backups. You can delete the audio at any time and keep the words.
 - The written transcript is turned into study notes only when you choose,
   using the AI provider you set up.
+- To write the words, your Mac or iPhone may download Apple's on-device speech model once,
+  before the first transcription. Your audio stays on your device and is never
+  sent to Apple or anyone else.
 - Ask before recording people; some places require everyone's consent.
 
 ### iPhone Shortcuts (only when you run one)
@@ -105,8 +112,9 @@ IP address.
 
 - When you press download on an optional figure pack (such as the sectional
   chart excerpts), the app downloads one file from `github.com`, which may
-  hand the download on to `objects.githubusercontent.com`. Nothing about you
-  is sent with the request.
+  hand the download on to GitHub's download servers
+  (`release-assets.githubusercontent.com` or `objects.githubusercontent.com`).
+  Nothing about you is sent with the request.
 
 ### Links you open
 
@@ -116,7 +124,8 @@ IP address.
 ## Your API key
 
 - Your key is kept in your operating system's secure store: the macOS login
-  Keychain (on the signed, released app) or Windows Credential Manager. If the
+  Keychain (on the signed, released app), the iPhone Keychain or Windows
+  Credential Manager. If the
   secure store is not available, for example in a development or unsigned
   build, the key is saved instead as a private file in the app's folder on your
   device (`gemini-key` or `claude-key`), readable only by your user account on
@@ -131,6 +140,8 @@ IP address.
 - Your key is never included in a backup.
 - Disconnecting in Settings deletes the key from the secure store and any key file. You can also revoke the key at
   any time in Google AI Studio or the Anthropic Console.
+- A key in the secure store can stay there after you delete or uninstall the
+  app, including on iPhone. Disconnect in Settings first to remove it.
 
 ## Backups and Send to iPhone
 
@@ -143,9 +154,13 @@ IP address.
 
 ## Deleting your data
 
-- Disconnecting a provider deletes its key from your device.
-- Uninstalling the app and deleting its folder (listed above) removes
-  everything it stored on your device. Copies you saved yourself (backups) stay
+- Disconnect your AI provider in Settings first. That deletes its key from your
+  device. Removing the app without doing this can leave the key in the Mac or
+  iPhone Keychain.
+- Then uninstall the app. On a computer, also delete the app's folder (listed
+  above) and, on a Mac, the log folder
+  `~/Library/Logs/com.herflightdeck.app/`.
+- Copies you saved yourself (backups, exports and Send to iPhone files) stay
   where you put them.
 - We hold none of your data, so there is nothing for us to delete or hand over.
 
