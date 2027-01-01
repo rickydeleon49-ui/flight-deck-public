@@ -1,6 +1,6 @@
 # Your Flight Deck privacy policy
 
-Last updated: 24 December 2026
+Last updated: 1 January 2027
 Provider terms last reviewed: 8 November 2026
 
 Your Flight Deck is a study companion for student pilots. This policy explains
@@ -43,10 +43,14 @@ IP address.
   feature. When you connect, the app makes one request to check the key works.
 - Making a study guide, flashcards, a practice test or a study kit: the app
   first shows a confirmation that names the file. Only after you confirm is
-  that one file (or the chapter you chose) sent.
+  that one file (or the chapter you chose) sent. "Make 10 more cards" also
+  sends the questions on the cards you already have, so they aren't repeated.
 - Ask: when you press Ask, your question, the recent conversation on that
-  screen and the study file (or, for a card or practice question, that item
-  and the text of the nearby PDF pages) are sent.
+  screen and the study file, with its title and the summary from your saved
+  study guide, are sent. For a card or practice question, that item and the
+  text of the nearby PDF pages are sent instead of the file.
+- Explain: when you select words in a study guide and press Explain, those
+  words are sent right away. The PDF itself is not sent.
 - Never sent: your personal notes, flight log, profile and other library files.
   Files filed as administrative documents, or attached to a certificate,
   medical or identification record, are refused outright.
@@ -162,7 +166,8 @@ IP address.
   `~/Library/Logs/com.herflightdeck.app/`.
 - Copies you saved yourself (backups, exports and Send to iPhone files) stay
   where you put them.
-- We hold none of your data, so there is nothing for us to delete or hand over.
+- We hold none of your app data, so there is nothing for us to delete or hand
+  over. If you emailed us, you can ask us to delete those emails.
 
 ## Children
 
@@ -176,5 +181,9 @@ a new "Last updated" date.
 
 ## Contact
 
-Questions about this policy: open an issue at
-<https://github.com/rickydeleon49-ui/flight-deck-public/issues>.
+Questions about this policy, or help with the app: email
+<yourflightdeck.support@gmail.com>.
+
+If you email us, we receive your address and whatever you write or attach, and
+Google hosts that mailbox. We use it only to answer you. Please don't send
+passwords, provider keys or medical records.

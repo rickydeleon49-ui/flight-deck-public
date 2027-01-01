@@ -1,5 +1,5 @@
-# Publishes only the privacy policy (PRIVACY.md rendered to _site/) to GitHub
-# Pages. Nothing else in the repository, docs/ included, is uploaded.
+# Publishes only the privacy policy and the support page (PRIVACY.md and
+# SUPPORT.md rendered to _site/) to GitHub Pages. Nothing else is uploaded.
 # Needs Settings > Pages > Build and deployment > Source: "GitHub Actions".
 name: Privacy policy page
 
@@ -8,6 +8,7 @@ on:
     branches: [main]
     paths:
       - PRIVACY.md
+      - SUPPORT.md
       - scripts/build-privacy-page.mjs
       - .github/workflows/pages.yml
   workflow_dispatch:
