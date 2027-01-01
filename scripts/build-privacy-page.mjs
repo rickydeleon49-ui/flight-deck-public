@@ -1,8 +1,9 @@
 #!/usr/bin/env node
-// Renders PRIVACY.md into the GitHub Pages site (privacy/index.html plus a
-// landing page). PRIVACY.md is the only source; nothing generated is committed.
-// Handles only what PRIVACY.md uses: #/##/### headings, paragraphs, "- " lists,
-// `code`, **bold** and <https://…> links. No dependencies.
+// Renders PRIVACY.md and SUPPORT.md into the GitHub Pages site (privacy/ and
+// support/ plus a landing page). Those two files are the only sources; nothing
+// generated is committed. Handles only what they use: #/##/### headings,
+// paragraphs, "- " lists, `code`, **bold**, <https://…> links and <email>
+// addresses. No dependencies.
 // Usage: node scripts/build-privacy-page.mjs [outDir=_site]
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { dirname, join, resolve } from "node:path";
@@ -13,6 +14,7 @@ const escape = (s) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/
 function inline(text) {
   return escape(text)
     .replace(/&lt;(https:\/\/[^\s&]+)&gt;/g, '<a href="$1">$1</a>')
+    .replace(/&lt;([^\s&@]+@[^\s&@]+)&gt;/g, '<a href="mailto:$1">$1</a>')
     .replace(/`([^`]+)`/g, "<code>$1</code>")
     .replace(/\*\*([^*]+)\*\*/g, "<strong>$1</strong>");
 }
@@ -87,15 +89,17 @@ export const LANDING_HTML = `<!doctype html>
 <meta http-equiv="refresh" content="0; url=privacy/">
 <title>Your Flight Deck</title>
 </head>
-<body><p><a href="privacy/">Your Flight Deck privacy policy</a></p></body>
+<body><p><a href="privacy/">Your Flight Deck privacy policy</a></p><p><a href="support/">Support</a></p></body>
 </html>
 `;
 
 if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
   const root = join(dirname(fileURLToPath(import.meta.url)), "..");
   const outDir = resolve(process.argv[2] ?? join(root, "_site"));
-  mkdirSync(join(outDir, "privacy"), { recursive: true });
-  writeFileSync(join(outDir, "privacy", "index.html"), renderPrivacyHtml(readFileSync(join(root, "PRIVACY.md"), "utf8")));
+  for (const [dir, source] of [["privacy", "PRIVACY.md"], ["support", "SUPPORT.md"]]) {
+    mkdirSync(join(outDir, dir), { recursive: true });
+    writeFileSync(join(outDir, dir, "index.html"), renderPrivacyHtml(readFileSync(join(root, source), "utf8")));
+  }
   writeFileSync(join(outDir, "index.html"), LANDING_HTML);
-  console.log(`Privacy page written to ${outDir}`);
+  console.log(`Privacy and support pages written to ${outDir}`);
 }
